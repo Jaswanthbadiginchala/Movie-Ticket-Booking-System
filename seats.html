@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Select Seats</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🎬 CineBook</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="movies.html">Movies</a>
+<a href="booking.html">Book Ticket</a>
+
+</nav>
+
+</header>
+
+<div class="seat-container">
+
+<h2>Select Your Seats</h2>
+
+<h3 class="screen">SCREEN</h3>
+
+<div class="seats">
+
+<button class="seat" onclick="toggleSeat(this)">A1</button>
+<button class="seat" onclick="toggleSeat(this)">A2</button>
+<button class="seat booked">A3</button>
+<button class="seat" onclick="toggleSeat(this)">A4</button>
+<button class="seat" onclick="toggleSeat(this)">A5</button>
+<button class="seat" onclick="toggleSeat(this)">A6</button>
+
+<button class="seat" onclick="toggleSeat(this)">B1</button>
+<button class="seat" onclick="toggleSeat(this)">B2</button>
+<button class="seat" onclick="toggleSeat(this)">B3</button>
+<button class="seat booked">B4</button>
+<button class="seat" onclick="toggleSeat(this)">B5</button>
+<button class="seat" onclick="toggleSeat(this)">B6</button>
+
+<button class="seat" onclick="toggleSeat(this)">C1</button>
+<button class="seat" onclick="toggleSeat(this)">C2</button>
+<button class="seat" onclick="toggleSeat(this)">C3</button>
+<button class="seat" onclick="toggleSeat(this)">C4</button>
+<button class="seat booked">C5</button>
+<button class="seat" onclick="toggleSeat(this)">C6</button>
+
+<button class="seat" onclick="toggleSeat(this)">D1</button>
+<button class="seat" onclick="toggleSeat(this)">D2</button>
+<button class="seat" onclick="toggleSeat(this)">D3</button>
+<button class="seat" onclick="toggleSeat(this)">D4</button>
+<button class="seat" onclick="toggleSeat(this)">D5</button>
+<button class="seat" onclick="toggleSeat(this)">D6</button>
+
+</div>
+
+<h2 id="totalPrice">
+
+Selected Seats : 0 <br><br>
+
+Total Price : ₹0
+
+</h2>
+
+<br>
+
+<a href="payment.html">
+
+<button>
+
+Proceed to Payment
+
+</button>
+
+</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

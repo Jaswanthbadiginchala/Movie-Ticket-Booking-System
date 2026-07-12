@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CineBook E-Ticket</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+<div class="ticket">
+
+<div class="top">
+
+<h1>🎬 CineBook</h1>
+
+<p>E-MOVIE TICKET</p>
+</div>
+<div class="middle">
+
+<h2 id="movie"></h2>
+
+<table>
+
+
+
+<tr>
+<td><b>Booking ID</b></td>
+<td id="booking"></td>
+</tr>
+
+<tr>
+<td><b>Customer</b></td>
+<td id="name"></td>
+</tr>
+
+<tr>
+<td><b>Theatre</b></td>
+<td id="theatre"></td>
+</tr>
+
+<tr>
+<td><b>Date</b></td>
+<td id="date"></td>
+</tr>
+
+<tr>
+<td><b>Show Time</b></td>
+<td id="time"></td>
+</tr>
+
+<tr>
+<td><b>Seats</b></td>
+<td id="seats"></td>
+</tr>
+
+<tr>
+<td><b>Amount</b></td>
+<td>₹<span id="amount"></span></td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="cut"></div>
+
+<div class="bottom">
+
+<div class="qr">
+
+██████████
+
+<br>
+
+██ ▄▄▄ ██
+
+<br>
+
+██ ███ ██
+
+<br>
+
+██████████
+
+</div>
+
+<p>
+
+Please show this ticket at the entrance.
+
+</p>
+
+<h3>
+
+🍿 Enjoy Your Movie 🍿
+
+</h3>
+
+<button onclick="window.print()">
+
+🖨 Print Ticket
+
+</button>
+
+<br><br>
+
+<a href="index.html" class="btn">
+
+Home
+
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+document.getElementById("name").innerHTML=localStorage.getItem("customer");
+
+document.getElementById("movie").innerHTML=localStorage.getItem("movie");
+
+document.getElementById("theatre").innerHTML=localStorage.getItem("theatre");
+
+document.getElementById("date").innerHTML=localStorage.getItem("date");
+
+document.getElementById("time").innerHTML=localStorage.getItem("time");
+
+document.getElementById("seats").innerHTML=localStorage.getItem("seats");
+
+document.getElementById("amount").innerHTML=localStorage.getItem("amount");
+
+document.getElementById("booking").innerHTML="CB"+Math.floor(Math.random()*900000+100000);
+
+</script>
+
+</body>
+
+</html>
